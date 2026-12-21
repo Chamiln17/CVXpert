@@ -4,7 +4,8 @@ version = "0.1.1"
 description = "LLM workflow that reviews and rewrites CVs against cited Guidelines"
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 authors = [{ name = "Chamel Nadir Bouacha" }]
 dependencies = [
     "pydantic-ai-slim[openrouter]>=2.54",

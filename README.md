@@ -1,7 +1,7 @@
 # CVXpert
 
 [![CI](https://github.com/Chamiln17/CVXpert/actions/workflows/ci.yml/badge.svg)](https://github.com/Chamiln17/CVXpert/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 
 **A CV reviewer that cites its sources and refuses to make things up.**
@@ -242,6 +242,6 @@ It needs an OpenRouter key with a credit limit of at most $1, set on the key in 
 
 ## License
 
-MIT, see [`LICENSE`](LICENSE).
+MITNC-1.0 (MIT + NO CLAUDE), see [`LICENSE`](LICENSE).
 
 The bundled font, Noto Sans Regular and Bold subset to Latin, punctuation and currency characters (`cvxpert/fonts/`), is licensed under the SIL Open Font License 1.1; see `cvxpert/fonts/OFL.txt`. Runtime dependencies keep their own licences; among them, `markdown` is BSD-3-Clause and `fpdf2` is LGPL-3.0.
